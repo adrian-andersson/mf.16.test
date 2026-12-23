@@ -1,0 +1,57 @@
+<Objs Version="1.1.0.1" xmlns="http://schemas.microsoft.com/powershell/2004/04">
+  <Obj RefId="0">
+    <TN RefId="0">
+      <T>System.Management.Automation.PSCustomObject</T>
+      <T>System.Object</T>
+    </TN>
+    <MS>
+      <S N="moduleName">mf.161.test</S>
+      <S N="description">Test v161</S>
+      <Version N="minimumPsVersion">7.6.0</Version>
+      <I32 N="startVersion">1</I32>
+      <S N="testDependencies">PesterAndScriptAnalyzer</S>
+      <S N="pesterCoverageRunner">Linux</S>
+      <Obj N="pesterAdditionalRunners" RefId="1">
+        <TN RefId="1">
+          <T>System.String[]</T>
+          <T>System.Array</T>
+          <T>System.Object</T>
+        </TN>
+        <LST />
+      </Obj>
+      <B N="pesterCoverageTestsMustPass">true</B>
+      <B N="pesterAdditionalMustPass">true</B>
+      <I32 N="coverageTarget">75</I32>
+      <B N="coverageMustPass">true</B>
+      <I32 N="fileCoverageTarget">75</I32>
+      <B N="fileCoverageMustPass">true</B>
+      <B N="noFilesWithZeroCoverage">false</B>
+      <B N="lintMustPass">false</B>
+      <Obj N="projectRulesMustPass" RefId="2">
+        <TNRef RefId="1" />
+        <LST />
+      </Obj>
+      <S N="sourceProvenance">Auto</S>
+      <B N="buildTestReleaseNotes">true</B>
+      <B N="changelogAttribution">false</B>
+      <Nil N="limitReleasesToBranches" />
+      <B N="publishStableToPSGallery">false</B>
+      <B N="allowPSGalleryPublishForPrivateRepo">false</B>
+      <B N="allowAZDTagRelease">false</B>
+      <S N="preferredTestFileLocation">SideBySide</S>
+      <S N="preferredPublicFolder">Public</S>
+      <Nil N="moduleAuthors" />
+      <S N="companyName"></S>
+      <Nil N="tags" />
+      <S N="projectUri">https://github.com/adrian-andersson/mf.16.test</S>
+      <Nil N="licenseUri" />
+      <S N="guid">2c73ab8b-cfdb-4ec8-a3d6-fd755a5af527</S>
+      <S N="moduleforgeVersion">1.6.1</S>
+      <S N="iconUri"></S>
+      <Nil N="requiredModules" />
+      <Nil N="ExternalModuleDependencies" />
+      <S N="DefaultCommandPrefix"></S>
+      <Nil N="PrivateData" />
+    </MS>
+  </Obj>
+</Objs>
