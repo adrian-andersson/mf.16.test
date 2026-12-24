@@ -18,7 +18,7 @@
 # Microsoft.PowerShell.PlatyPS for DocsUpdate.
 @{
     'ModuleForge' = @{
-        version = '[1.6.1-prev001, 2.0.0)'
+        version = '[1.6.1, 2.0.0)'
         prerelease = 'true'
         repository = 'PSGallery'
     }
